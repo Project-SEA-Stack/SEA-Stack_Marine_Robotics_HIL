@@ -1,5 +1,7 @@
 # Marine Robotics HIL — SEA-Stack Integration
 
+<img width="4032" height="2268" alt="PXL_20260408_234507169" src="https://github.com/user-attachments/assets/c4840f21-c207-43c8-b4e2-d357700d4908" />
+<img width="1075" height="823" alt="image" src="https://github.com/user-attachments/assets/32c4ae46-ca8b-49b1-aab8-474ac37d7ffa" />
 
 
 This is the SEA-Stack-integrated variant of the [original repo](https://github.com/salhus/Marine_Robotics_HIL_Project_Chrono_ROS2-Controls). SEA-Stack hydrodynamics is wired into `chrono_flap_node` via the `seastack_h5_path` parameter (opt-in by default). See [`docs/sea-stack-integration.md`](docs/sea-stack-integration.md) for the full pipeline, telemetry topics, and safety story.
